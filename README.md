@@ -1,5 +1,11 @@
 # Zrozi
 
+[![Stars](https://img.shields.io/github/stars/sudormfyourmom/Zrozi?logo=github&color=yellow)](https://github.com/sudormfyourmom/Zrozi/stargazers)
+[![Release](https://img.shields.io/github/v/release/sudormfyourmom/Zrozi?color=green)](https://github.com/sudormfyourmom/Zrozi/releases)
+[![Downloads](https://img.shields.io/github/downloads/sudormfyourmom/Zrozi/total?color=blue)](https://github.com/sudormfyourmom/Zrozi/releases)
+[![Themes](https://img.shields.io/badge/Themes-16-purple)](https://github.com/sudormfyourmom/Zrozi#themes)
+[![Linux](https://img.shields.io/badge/Linux-Supported-success?logo=linux&logoColor=white)](https://www.linux.org/)
+
 Install and switch between 16 community themes for Jellyfin Web from a Linux terminal.
 
 [Preview themes](https://awesome-jellyfin.github.io/themes/) · [View installer](install.sh) · [Browse catalog data](themes.json)
