@@ -1,5 +1,6 @@
 # Zrozi
 
+[![Jellyfin](https://img.shields.io/badge/Jellyfin-12.0%2B-00A4DC?logo=jellyfin&logoColor=white)](https://jellyfin.org/)
 [![Stars](https://img.shields.io/github/stars/sudormfyourmom/Zrozi?logo=github&color=yellow)](https://github.com/sudormfyourmom/Zrozi/stargazers)
 [![Release](https://img.shields.io/github/v/release/sudormfyourmom/Zrozi?color=green)](https://github.com/sudormfyourmom/Zrozi/releases)
 [![Downloads](https://img.shields.io/github/downloads/sudormfyourmom/Zrozi/total?color=blue)](https://github.com/sudormfyourmom/Zrozi/releases)
