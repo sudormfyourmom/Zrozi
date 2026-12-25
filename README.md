@@ -9,9 +9,10 @@ Install and switch between 16 community themes for Jellyfin Web from a Linux ter
 You need a Jellyfin administrator account, Linux, curl and jq. Run the following in a writable directory.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/sudormfyourmom/Zrozi/main/install.sh -o install.sh
-sh install.sh
+curl -fsSL https://raw.githubusercontent.com/sudormfyourmom/Zrozi/main/install.sh | sudo bash
 ```
+
+Review the linked installer before running it. This command runs the downloaded script as root. You can omit `sudo` if you have write access to the backup directory.
 
 1. Choose **1** and enter a theme number from the table below.
 2. Enter your trusted server URL. Press Enter for local Jellyfin on port 8096. Remote servers require HTTPS.

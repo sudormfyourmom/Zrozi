@@ -1,4 +1,5 @@
 #!/bin/sh
+zrozi_main() {
 set -eu
 umask 077
 fail(){ echo "$1" >&2; exit 1; }
@@ -119,3 +120,11 @@ api --data-binary "@$tmp/new" >/dev/null
 api > "$tmp/check"
 same "$tmp/new" "$tmp/check" || fail 'Could not verify the saved settings. Check the Jellyfin dashboard.'
 echo 'Settings saved and verified. Refresh Jellyfin Web.'
+}
+
+# Parse the complete installer before reading interactive input.
+if [ -n "${BASH_VERSION:-}" ] && [ -z "${BASH_SOURCE:-}" ] && [ ! -t 0 ]; then
+  zrozi_main </dev/tty
+else
+  zrozi_main
+fi
