@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Abyss",
+    "author": "AumGupta",
+    "url": "https://github.com/AumGupta/abyss-jellyfin",
+    "description": "Dark frosted glass, smooth transitions and an optional home spotlight.",
+    "css": "https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/abyss.css"
+  },
+  {
+    "name": "Better Jellyfin UI",
+    "author": "tromoSM",
+    "url": "https://github.com/tromoSM/better-jellyfin-ui",
+    "description": "An iOS-inspired layout with animated navigation.",
+    "css": "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/theme.css"
+  },
+  {
+    "name": "Catppuccin",
+    "author": "catppuccin",
+    "url": "https://github.com/catppuccin/jellyfin",
+    "description": "Four pastel palettes from Latte to Mocha.",
+    "css": "https://jellyfin.catppuccin.com/theme.css"
+  },
+  {
+    "name": "ElegantFin",
+    "author": "lscambo13",
+    "url": "https://github.com/lscambo13/ElegantFin",
+    "description": "A Jellyseerr-inspired interface. Jellyfin 12 uses the mihaif7 edition.",
+    "jf12": "https://github.com/mihaif7/elegantfin-jf12",
+    "css": "https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css",
+    "css12": "https://cdn.jsdelivr.net/gh/mihaif7/elegantfin-jf12@main/Theme/ElegantFin-jf12-modern-latest.css"
+  },
+  {
+    "name": "Evergarden",
+    "author": "evergardentheme",
+    "url": "https://github.com/evergardentheme/jellyfin",
+    "description": "Seasonal colors. Zrozi selects Winter.",
+    "css": "https://evergardentheme.github.io/jellyfin/evergarden-winter.css"
+  },
+  {
+    "name": "ijelly",
+    "author": "safiyu",
+    "url": "https://github.com/safiyu/ijelly",
+    "description": "Six designs including Gallery and Blueprint. Zrozi selects Apple TV.",
+    "css": "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly.css"
+  },
+  {
+    "name": "infinitv",
+    "author": "buesche87",
+    "url": "https://github.com/buesche87/infinitv",
+    "description": "Includes an experimental build for Jellyfin 12.",
+    "css": "https://buesche87.github.io/infinitv/infinitv.css",
+    "css12": "https://buesche87.github.io/infinitv/infinitv-dev-v12.css"
+  },
+  {
+    "name": "Jellyfish",
+    "author": "n00bcodr",
+    "url": "https://github.com/n00bcodr/Jellyfish",
+    "description": "Custom colors inspired by Flow, Zesty and Ultrachromic.",
+    "css": "https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/theme.css"
+  },
+  {
+    "name": "JellyThemes",
+    "author": "kingchenc",
+    "url": "https://github.com/kingchenc/JellyThemes",
+    "description": "Six dark themes with a floating glass toolbar. Zrozi selects Solaris for Jellyfin 12.",
+    "css": "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Solaris/Solaris.css",
+    "minMajor": 12
+  },
+  {
+    "name": "Nebula",
+    "author": "nemesbak",
+    "url": "https://github.com/nemesbak/jellyfin-nebula",
+    "description": "Rounded cards and violet-to-cyan accents for Jellyfin 12.",
+    "css": "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@2/nebula.css",
+    "minMajor": 12
+  },
+  {
+    "name": "Netflin",
+    "author": "ahza-code",
+    "url": "https://github.com/ahza-code/Netflin",
+    "description": "Red accents and cinematic banners. Use the Modern layout and Auto display mode on Jellyfin 12.",
+    "css": "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css",
+    "minMajor": 12
+  },
+  {
+    "name": "NeutralFin",
+    "author": "KartoffelChipss",
+    "url": "https://github.com/KartoffelChipss/NeutralFin",
+    "description": "A black and gray variation of ElegantFin.",
+    "css": "https://cdn.jsdelivr.net/gh/KartoffelChipss/NeutralFin@latest/theme/neutralfin-minified.css"
+  },
+  {
+    "name": "Scyfin",
+    "author": "loof2736",
+    "url": "https://github.com/loof2736/scyfin",
+    "description": "Custom backdrops and optional color schemes.",
+    "css": "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/scyfin-theme.css"
+  },
+  {
+    "name": "SleekFin",
+    "author": "varunaditya-plus",
+    "url": "https://github.com/varunaditya-plus/SleekFin",
+    "description": "A server plugin with a live UI builder. Requires Jellyfin 12 and File Transformation.",
+    "minMajor": 12
+  },
+  {
+    "name": "Ultrachromic",
+    "author": "CTalvio",
+    "url": "https://github.com/CTalvio/Ultrachromic",
+    "description": "Modular styles. Zrozi selects the Monochromic preset.",
+    "css": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css"
+  },
+  {
+    "name": "Zombie",
+    "author": "MakD",
+    "url": "https://github.com/MakD/zombie-release",
+    "description": "AMOLED black for Jellyfin 12. The featured banner requires Jellyfin Media Bar.",
+    "css": "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/zombie_revived.css",
+    "minMajor": 12
+  }
+]
