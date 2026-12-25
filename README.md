@@ -7,7 +7,7 @@
 [![Themes](https://img.shields.io/badge/Themes-16-purple)](https://github.com/sudormfyourmom/Zrozi#themes)
 [![Linux](https://img.shields.io/badge/Linux-Supported-success?logo=linux&logoColor=white)](https://www.linux.org/)
 
-Install and switch between 16 community themes for Jellyfin Web from a Linux terminal.
+Install and switch between 16 community themes for Jellyfin Web from a Linux terminal
 
 [Preview themes](https://awesome-jellyfin.github.io/themes/) · [View installer](install.sh) · [Browse catalog data](themes.json)
 
