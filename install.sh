@@ -101,13 +101,18 @@ fi
 jq -e --arg op "$action" --rawfile css "$tmp/theme" '
   (if has("CustomCss") then "CustomCss" elif has("customCss") then "customCss" else error("Missing Custom CSS field") end) as $k |
   .[$k] |= (
-    (. // "") | gsub("/\\* ZORZA (?<tag>START|END) \\*/"; "/* ZORZ \(.tag) */") |
-    split("/* ZORZ START */") as $a |
-    split("/* ZORZ END */") as $b |
     (if $op=="1" then ($css | sub("\\n+$";"")) else "" end) as $new |
-    if ($a|length)==1 and ($b|length)==1 then $new+.
-    elif ($a|length)==2 and ($b|length)==2 and ($a[1]|contains("/* ZORZ END */")) then $new+$a[0]+$b[1]
-    else error("Check the Zrozi markers in Custom CSS") end
+    # jq splits an empty string into zero parts. Fresh servers may return null.
+    if . == null or . == "" then
+      if $op == "1" then $new else . end
+    else
+      . | gsub("/\\* ZORZA (?<tag>START|END) \\*/"; "/* ZORZ \(.tag) */") |
+      split("/* ZORZ START */") as $a |
+      split("/* ZORZ END */") as $b |
+      if ($a|length)==1 and ($b|length)==1 then $new+.
+      elif ($a|length)==2 and ($b|length)==2 and ($a[1]|contains("/* ZORZ END */")) then $new+$a[0]+$b[1]
+      else error("Incomplete, reversed or duplicate Zrozi markers in Custom CSS. No changes were saved.") end
+    end
   )' "$tmp/old" > "$tmp/new"
 same(){ jq -e -s 'length==2 and .[0]==.[1]' "$1" "$2" >/dev/null; }
 if same "$tmp/old" "$tmp/new"; then echo 'No changes needed.'; exit 0; fi
