@@ -9,7 +9,7 @@
 
 Install and switch between 16 community themes for Jellyfin Web from a Linux terminal
 
-[Preview themes](https://awesome-jellyfin.github.io/themes/) · [View installer](install.sh) · [Browse catalog data](themes.json)
+[Preview themes](https://awesome-jellyfin.github.io/themes/) · [View installer](install.sh) · [Browse catalog data](themes.json) · [Changelog](CHANGELOG.md)
 
 ## Quick start
 
