@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed false save failures on Jellyfin 12.4 by reading the same lowercase `branding` configuration key that Jellyfin updates. Rerunning the installer detects an already saved theme.
+
 ## [1.0.1](https://github.com/sudormfyourmom/Zrozi/releases/tag/v1.0.1) — 2026-12-26
 
 ### Fixed

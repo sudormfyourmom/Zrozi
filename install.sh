@@ -51,7 +51,8 @@ unset secret
 printf '%s, Token="%s"\n' "$auth" "$token" > "$tmp/key"
 unset token
 api(){
-  curl -q -fsS --max-time 25 -H "@$tmp/key" -H 'Content-Type: application/json' "$@" "${base%/}/System/Configuration/Branding"
+  # Jellyfin 12.4 caches named configuration by case-sensitive key and writes to "branding".
+  curl -q -fsS --max-time 25 -H "@$tmp/key" -H 'Content-Type: application/json' "$@" "${base%/}/System/Configuration/branding"
 }
 api > "$tmp/old"
 : > "$tmp/theme"
